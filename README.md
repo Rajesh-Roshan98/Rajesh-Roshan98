@@ -54,22 +54,6 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 | **Blog Master** | Content publishing platform with separate frontend and backend services | React, Express, MongoDB | [Frontend](https://github.com/Rajesh-Roshan98/Blog-Master-Frontend) · [Backend](https://github.com/Rajesh-Roshan98/Blog-Master-Backend) |
 | **ClimaCast** | Real-time weather forecasting web app with interactive charts and timezone-aware analytics | React, Tailwind CSS, Recharts, Framer Motion | [Live](https://climacast-app.vercel.app/) · [Repository](https://github.com/Rajesh-Roshan98/WeatherApp) |
 
-<details>
-<summary><b>Architecture Spotlight: Cloud UBA (System Design)</b></summary>
-<br />
-
-```mermaid
-flowchart LR
-    Client["React Client (UBA-FRONTEND)"] -->|HTTPS / JWT| Gateway["Node.js + Express API Gateway"]
-    Gateway -->|Rate Limiting| Redis[("Redis Store")]
-    Gateway -->|Telemetry & Logs| Mongo[("MongoDB")]
-    Gateway -->|Feature Payload| ML["FastAPI ML Service (Isolation Forest)"]
-    ML -->|Risk Score| Gateway
-    Gateway -->|Socket.io Alerts| Client
-```
-
-</details>
-
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
