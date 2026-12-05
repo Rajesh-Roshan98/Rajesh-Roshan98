@@ -34,7 +34,7 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 | Project | Overview | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **SAMVOX** | Full-stack web application with decoupled client and API architecture | React, Node.js, Express, MongoDB | [Frontend](https://github.com/Rajesh-Roshan98/SAMVOX_FRONTEND) · [Backend](https://github.com/Rajesh-Roshan98/SAMVOX_BACKEND) |
-| **UBA** | Cloud User Behavioral Analytics & data exfiltration detection system using ML anomaly scoring | Node.js, Express, MongoDB, Python, FastAPI, Scikit-Learn | [Backend](https://github.com/Rajesh-Roshan98/UBA-BACKEND) |
+| **UBA** | Cloud User Behavioral Analytics & data exfiltration detection system using ML anomaly scoring | React, Node.js, Express, MongoDB, Python, FastAPI, Scikit-Learn | [Frontend](https://github.com/Rajesh-Roshan98/UBA-FRONTEND) · [Backend](https://github.com/Rajesh-Roshan98/UBA-BACKEND) |
 | **Blog Master** | Content publishing platform with separate frontend and backend services | React, Express, MongoDB | [Frontend](https://github.com/Rajesh-Roshan98/Blog-Master-Frontend) · [Backend](https://github.com/Rajesh-Roshan98/Blog-Master-Backend) |
 | **Developer Portfolio** | Personal portfolio site backed by a custom API | React, Tailwind CSS, Node.js | [Live](https://rrajesh-portfolio.vercel.app/) · [Frontend](https://github.com/Rajesh-Roshan98/Rajesh-Portfolio) · [Backend](https://github.com/Rajesh-Roshan98/Portfolio-backend) |
 
