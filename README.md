@@ -1,9 +1,5 @@
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:312E81&height=180&section=header&text=Rajesh%20Roshan&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20MERN%20%26%20Scalable%20Backend%20Systems&descAlignY=60&descSize=16&descColor=94A3B8"
-    alt="Rajesh Roshan - Full-Stack Developer"
-    width="100%"
-  />
+  <img src="./assets/banner.svg" alt="Rajesh Roshan - Full-Stack Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -57,17 +53,10 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rajesh-Roshan98&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="Rajesh Roshan GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rajesh-Roshan98&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Languages" height="165" />
+  <img src="https://img.shields.io/github/followers/Rajesh-Roshan98?label=Followers&style=for-the-badge&color=1E293B&labelColor=0F172A&logo=github&logoColor=38BDF8" alt="GitHub Followers" />
+  <img src="https://img.shields.io/github/stars/Rajesh-Roshan98?affiliations=OWNER&style=for-the-badge&color=1E293B&labelColor=0F172A&logo=github&logoColor=FBBF24" alt="Total Stars" />
 </p>
 
-<details>
-<summary><b>Contribution Streak & Activity Graph</b></summary>
-<br />
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajesh-Roshan98&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak Stats" />
 </p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajesh-Roshan98&theme=tokyo-night&hide_border=true&area=true&radius=10" alt="GitHub Activity Graph" width="95%" />
-</p>
-</details>
