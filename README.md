@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Full--Stack%20%26%20Backend%20Roles-10B981?style=for-the-badge" alt="Open to Full-Stack and Backend Roles" />
+  <img src="./assets/status.svg" alt="Open to Full-Stack and Backend Roles" />
 </p>
 
 <p align="center">
@@ -25,7 +25,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## About Me
 
@@ -35,7 +37,9 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 - **Engineering Interests:** System design, Redis rate limiting, ML-driven anomaly detection, and secure-by-default architectures
 - **Currently:** Refining backend scalability patterns and building full-stack products
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Featured Projects
 
@@ -46,7 +50,9 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 | **Blog Master** | Content publishing platform with separate frontend and backend services | React, Express, MongoDB | [Frontend](https://github.com/Rajesh-Roshan98/Blog-Master-Frontend) · [Backend](https://github.com/Rajesh-Roshan98/Blog-Master-Backend) |
 | **ClimaCast** | Real-time weather forecasting web app with interactive charts and timezone-aware analytics | React, Tailwind CSS, Recharts, Framer Motion | [Live](https://climacast-app.vercel.app/) · [Repository](https://github.com/Rajesh-Roshan98/WeatherApp) |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## Tech Stack
 
@@ -58,7 +64,9 @@ Full-Stack Developer focused on building **scalable web applications** and **res
 | **Databases & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB-1E293B?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-1E293B?style=flat-square&logo=redis&logoColor=DC382D) |
 | **Tooling** | ![Git](https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1E293B?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-1E293B?style=flat-square&logo=postman&logoColor=FF6C37) |
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 ## GitHub Analytics
 
@@ -79,7 +87,9 @@ Full-Stack Developer focused on building **scalable web applications** and **res
   </picture>
 </p>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="100%" />
+</p>
 
 <p align="center">
   <sub>Always open to discussing scalable backend systems, MERN architecture, and security-first engineering · <a href="mailto:rrajeshroshan89@gmail.com">Get in touch</a></sub>
