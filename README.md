@@ -88,41 +88,6 @@ flowchart LR
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## GitHub Analytics
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Rajesh-Roshan98?label=Followers&style=for-the-badge&color=1E293B&labelColor=0F172A&logo=github&logoColor=38BDF8" alt="GitHub Followers" />
-  <img src="https://img.shields.io/github/stars/Rajesh-Roshan98?affiliations=OWNER&style=for-the-badge&color=1E293B&labelColor=0F172A&logo=github&logoColor=FBBF24" alt="Total Stars" />
-</p>
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics Dashboard" width="90%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajesh-Roshan98&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak Stats" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-    <img alt="3D Contribution Graph" src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rajesh-Roshan98/Rajesh-Roshan98/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajesh-Roshan98/Rajesh-Roshan98/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Rajesh-Roshan98/Rajesh-Roshan98/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
 <p align="center">
   <sub>Always open to discussing scalable backend systems, MERN architecture, and security-first engineering · <a href="mailto:rrajeshroshan89@gmail.com">Get in touch</a></sub>
 </p>
