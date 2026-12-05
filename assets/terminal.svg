@@ -1,0 +1,47 @@
+<svg width="860" height="225" viewBox="0 0 860 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="860" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect width="860" height="225" rx="12" fill="url(#termBg)" />
+  <rect x="0.75" y="0.75" width="858.5" height="223.5" rx="11.25" stroke="#334155" stroke-opacity="0.75" stroke-width="1.5" />
+
+  <!-- Title Bar -->
+  <path d="M 0.75 12 C 0.75 5.7868 5.7868 0.75 12 0.75 H 848 C 854.213 0.75 859.25 5.7868 859.25 12 V 34 H 0.75 V 12 Z" fill="#1E293B" fill-opacity="0.75" />
+  <line x1="0.75" y1="34" x2="859.25" y2="34" stroke="#334155" stroke-opacity="0.6" stroke-width="1" />
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="22" cy="17" r="5.5" fill="#EF4444" />
+  <circle cx="40" cy="17" r="5.5" fill="#F59E0B" />
+  <circle cx="58" cy="17" r="5.5" fill="#10B981" />
+
+  <!-- Title -->
+  <text x="430" y="21" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">
+    rajesh@dev: ~/workspace — zsh
+  </text>
+
+  <!-- Line 1 -->
+  <text x="24" y="64" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="40" y="64" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">whoami</text>
+  <text x="24" y="84" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">→ Full-Stack &amp; Backend Engineer (MERN Stack • FastAPI • System Design)</text>
+
+  <!-- Line 2 -->
+  <text x="24" y="114" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="40" y="114" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">cat current_focus.txt</text>
+  <text x="24" y="134" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">→ Distributed Caching (Redis), RBAC Security, &amp; ML-Driven Telemetry (UBA)</text>
+
+  <!-- Line 3 -->
+  <text x="24" y="164" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <text x="40" y="164" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">echo $AVAILABILITY</text>
+  <text x="24" y="184" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">→ Open to Full-Stack &amp; Backend Engineering opportunities</text>
+
+  <!-- Prompt + Blinking Cursor -->
+  <text x="24" y="208" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">$</text>
+  <rect x="40" y="196" width="8" height="14" rx="1" fill="#38BDF8">
+    <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite" />
+  </rect>
+</svg>
