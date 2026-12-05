@@ -96,6 +96,10 @@ flowchart LR
 </p>
 
 <p align="center">
+  <img src="./github-metrics.svg" alt="GitHub Metrics Dashboard" width="90%" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rajesh-Roshan98&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak Stats" />
 </p>
 
